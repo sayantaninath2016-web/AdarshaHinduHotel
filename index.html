@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adarsha Hindu Hotel</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="50" class="text-center" style="background-color: #F7F0E3; color: #2C1810;">
+    
+    <nav class="navbar navbar-expand-sm bg-success navbar-dark fixed-top" style="border-bottom: 3px solid #C9974A;">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand text-white" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                <img src="logo.png" class="rounded-pill" width="50" height="50"> &nbsp;
+                Adarsha Hindu Hotel
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#n">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="n" class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a href="#home" class="nav-link"><i class="bi bi-house"></i> Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link"><i class="bi bi-file-earmark-person"></i> About</a></li>
+                    <li class="nav-item"><a href="#menu" class="nav-link"><i class="bi bi-menu-app"></i> Menu</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link"><i class="bi bi-images"></i> Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="p-2">
+            <button class="btn btn-danger fw-bold" data-bs-toggle="offcanvas" data-bs-target="#a" style="border: 2px solid white; font-size: 20px;">
+                <i class="bi bi-person-vcard-fill"></i> Let's Connect
+            </button>
+        </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-end" id="a" tabindex="-1" style="background-color: #F7F0E3; border-left: 3px solid #C9974A;">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold text-success"><i class="bi bi-person-lines-fill"></i> Contact Details</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="contact-info mb-4 text-start">
+                <p><i class="bi bi-telephone-fill text-success"></i> <strong> Phone:</strong><br>+91-9123456780<br>+91-9087654321</p>
+                <p><i class="bi bi-envelope-fill text-success"></i> <strong> Email:</strong><br>info@adarshahinduhotel.com</p>
+                <p><i class="bi bi-geo-alt-fill text-success"></i> <strong> Address:</strong><br>Adarsha Hindu Hotel<br>12/3 College Street<br>Near College Street<br>Kolkata, West Bengal 700073<br>India</p>
+                <strong>Leave us a review ᯓ★</strong>
+                <p><textarea id="reviewText" class="form-control" style="background-color: #fff; border: 1px solid #C9974A;"></textarea></p>
+            </div>
+            <button class="btn btn-success w-100"><i class="bi bi-send-fill"></i> Send Message</button>
+        </div>
+    </div>
+
+    <div id="home">
+        <br><br><br>
+        <div class="d-flex justify-content-between align-items-center m-5 hero-layout">
+            <h1 class="text-start" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; line-height: 1.4;">A hotel inspired by <br><span style="font-weight: bold;">Bibhutibhushan Bandopadhyay's</span> <br>novel <span class="text-success">Adarsha Hindu Hotel</span> <br>Carrying forward <span class="text-success">Hajari Thakur's</span> dream <br>by providing culinary training, employment,<br> and financial independence to underprivileged women <br>passionate about the culinary arts.</h1>
+            <img src="author.jpg" class="img rounded-circle border border-warning" width="300" height="300" style="object-fit: cover; border-width: 4px !important;">
+        </div>
+        <h2 class="text-center bg-warning p-3 fw-bold" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; color: #2C1810;">
+            <span class="text-success"> Adarsha Hindu Hotel</span>
+        </h2>
+        <div class="container mt-4 mb-5 text-start" style="max-width: 850px; line-height: 1.8;">
+            <p class="fs-5 text-center">Adarsha Hindu Hotel is a Bengali heritage-inspired dining space rooted in tradition, simplicity, and honest hospitality. Inspired by the timeless values of Hajari Thakur, we bring together authentic Bengali flavours, warm service, and the nostalgic charm of old Kolkata.</p>
+            <p class="fs-5 text-center">From mustard-rich curries to homely rice meals, every dish reflects the comfort of traditional Bengali cooking. Our hotel is not just about food, but about preserving culture, literature, and the feeling of belonging.</p>
+            <p class="fs-5 text-center">Step inside to experience a blend of heritage, taste, and storytelling — where every meal carries the spirit of Bengal.</p>
+        </div>
+        <!-- NEW USP MISSION BLOCK -->
+<div class="container my-5">
+    <div class="p-4 rounded shadow-sm border border-success" style="background-color: #fff; border-left: 6px solid #1B4332 !important;">
+        <h3 class="text-success fw-bold text-start mb-3" style="font-family: Cambria, Georgia, serif;">
+            <i class="bi bi-heart-fill text-danger"></i> Our Social Mission: Empowering Women Through Food
+        </h3>
+        <p class="fs-5 text-start mb-0" style="line-height: 1.7; color: #5C3D2E;">
+            In Bibhutibhushan's novel, Hajari Thakur fought against humiliation and constant dismissal to prove his worth through his culinary craft. Today, <strong>Adarsha Hindu Hotel</strong> functions as a social enterprise. We partner with local communities to provide professional culinary training, sustainable livelihoods, and a dignified platform to underprivileged women who dream of a career in cooking. Every meal you order directly funds their growth, independence, and self-respect.
+        </p>
+    </div>
+</div>
+<!-- 3 HIGHLIGHT CARDS FOR THE SOCIAL ENTERPRISE USP -->
+<div class="container mb-5">
+    <div class="row g-4 justify-content-center">
+        
+        <!-- CARD 1: CULINARY TRAINING -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border border-success bg-white text-start">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <span class="fs-3">👩‍🍳</span>
+                        </div>
+                        <h4 class="card-title fw-bold text-success ms-3 m-0" style="font-family: Cambria, Georgia, serif;">Culinary Training</h4>
+                    </div>
+                    <p class="card-text fs-6 text-muted" style="line-height: 1.6;">
+                        Equipping women with commercial kitchen skills, food hygiene management, and traditional heritage recipes to build professional expertise.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 2: EMPLOYMENT -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border border-success bg-white text-start">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <span class="fs-3">💼</span>
+                        </div>
+                        <h4 class="card-title fw-bold text-success ms-3 m-0" style="font-family: Cambria, Georgia, serif;">Stable Income</h4>
+                    </div>
+                    <p class="card-text fs-6 text-muted" style="line-height: 1.6;">
+                        Creating fair-wage employment opportunities within our kitchen, ensuring a secure and reliable pathway out of financial distress.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 3: SUSTAINABLE GROWTH -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border border-success bg-white text-start">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <span class="fs-3">🌱</span>
+                        </div>
+                        <h4 class="card-title fw-bold text-success ms-3 m-0" style="font-family: Cambria, Georgia, serif;">Long-term Growth</h4>
+                    </div>
+                    <p class="card-text fs-6 text-muted" style="line-height: 1.6;">
+                        Fostering confidence, financial literacy, and administrative independence to help women break generational cycles of poverty.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+        <div id="car" class="carousel slide text-center bg-light py-4 border-top border-bottom" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#car" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#car" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#car" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#car" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#car" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#car" data-bs-slide-to="5"></button>
+                <button type="button" data-bs-target="#car" data-bs-slide-to="6"></button>
+                <button type="button" data-bs-target="#car" data-bs-slide-to="7"></button>
+            </div>
+            <div class="bg-success text-white p-2 mb-4">
+                <h1 class="m-0">What Our Customers Say about Us</h1>
+            </div>
+            <div class="carousel-inner container" style="max-width: 650px;">
+                <div class="carousel-item active">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="Sohini roy.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“A beautiful blend of literature, heritage, and food. The ambience feels calm and nostalgic.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Sohini Roy, Salt Lake</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="Ritwik Sen.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“Their Shorshe Ilish Bhapa was absolutely delicious. One of the best Bengali meals I’ve had in Kolkata.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Ritwik Sen, Howrah</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="Debolina mukherjee.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“Great food, warm hospitality, and a wonderful initiative supporting women in building independent careers.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Debolina Mukherjee, Dum Dum</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="arpan dutta.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“Loved the traditional atmosphere and the attention to detail in every dish. It feels homely and welcoming.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Arpan Dutta, College Street</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="Sayan Bhattacharya.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“The mustard-based dishes were rich, flavorful, and perfectly balanced. Definitely visiting again.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Sayan Bhattacharya, New Town</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="Moumita Das.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“More than a restaurant — it feels like stepping into a story from classic Bengali literature.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Moumita Das, Shyambazar</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="Anirban.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“The food reminded me of my grandmother’s cooking. Simple, authentic, and full of Bengali flavour.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Anirban Chatterjee, Kolkata</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <img src="Ipshita Ghosh.jpg" class="img rounded-circle mb-3 border" width="90" height="90" style="object-fit: cover;">
+                            <p class="fs-5 italic">“A perfect place for people who appreciate authentic Bengali cuisine and literary heritage.”</p>
+                            <span class="badge bg-success fs-6 mt-2">Ipsita Ghosh, Behala</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle p-2"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle p-2"></span>
+            </button>
+        </div>
+        <br><br>
+    </div>
+
+    <div id="about">
+        <h1 class="text-white bg-success p-2" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">About Us</h1>
+        <div class="container text-center m-3 mx-auto" style="max-width: 900px;">
+            <h1 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">  <span class="text-success">Adarsha Hindu Hotel</span></h1>
+            <h4>College Street, Kolkata </h4>
+            <h5 style="font-style: italic; color: #5C3D2E;"> A trusted place for quality meals and comfortable rest at reasonable prices.</h5>
+            <h3 style="font-family: monospace;" class="text-success fw-bold">Come, visit, and experience it yourself!</h3>
+            <br><br>
+            <h1><u>Our Story</u></h1>
+           <p class="fs-5 text-start">Adarsha Hindu Hotel is inspired by the journey and values of Hajari Thakur, the protagonist of Bibhutibhushan Bandopadhyay’s timeless novel. His dedication to honest cooking, discipline, and self-respect transformed a humble eatery into a place of trust and dignity.</p>
+
+<p class="fs-5 text-start">We carry forward that same philosophy in our kitchen, not just through the food we serve, but through the lives we touch. Today, Adarsha Hindu Hotel functions as a proud social enterprise. True to Hajari's spirit of fighting against marginalization, our kitchen is powered entirely by resilient women from underprivileged backgrounds who are pursuing a professional career in the culinary arts.</p>
+
+<p class="fs-5 text-start">By transitioning from home cooks to professional culinary artists, our team members find a clear pathway to stable livelihoods, fair wages, and financial security. We believe that true hospitality doesn't just feed the guest—it actively lifts up, respects, and empowers the hands that prepare the food.</p>
+
+<p class="fs-5 text-start">Every dish is prepared with simplicity, authenticity, and care, staying true to the roots of traditional Bengali cuisine. We believe that food is not just about taste, but about warmth, honesty, and creating a supportive space where these culinary artists can grow, lead, and thrive independently.</p>
+
+<p class="fs-5 text-start">Inspired by the traditional Bengali “pice hotels” of old Kolkata, our hotel recreates the warmth and simplicity of a time when food was served with care, honesty, and affection. Every corner of our space reflects the cultural soul of Bengal — from the aroma of freshly prepared spices to the nostalgic ambience inspired by classic Bengali households.</p>
+
+<p class="fs-5 text-start">We take pride in preserving authentic Bengali recipes that have been passed down through generations. Our chefs combine traditional cooking techniques with modern food safety and kitchen management skills acquired through our culinary training programs, ensuring that every meal carries the true essence of Bengali heritage and homemade comfort.</p>
+
+<p class="fs-5 text-start">At Adarsha Hindu Hotel, dining is more than simply eating food. It is about slowing down, sharing conversations, and experiencing the warmth of togetherness. Whether you visit with family, friends, or as a traveler exploring Kolkata, your support directly fuels long-term independence and breaks generational cycles of poverty for our team.</p>
+
+<p class="fs-5 text-start">The spirit of Hajari Thakur continues to inspire us every day — his honesty, dedication, and dream of building a respected establishment through hard work and sincerity. We strive to honour that same spirit through our service, hospitality, social mission, and commitment to quality.</p>
+
+<p class="fs-5 text-start">From traditional Bengali thalis to rich mustard-based delicacies and comforting homemade preparations, our menu celebrates the diversity and richness of Bengal’s culinary traditions. Every plate we serve tells a story of culture, social impact, heritage, and timeless taste.</p>
+
+<p class="fs-5 text-start">Located in the heart of College Street, surrounded by books, history, and intellectual heritage, Adarsha Hindu Hotel offers an atmosphere where literature, social empowerment, and cuisine beautifully come together.</p>
+        </div>
+        <br><br>
+    </div>
+
+    <div id="menu" class="container style-menu-list" style="max-width: 900px;">
+        <h1 class="text-center bg-warning p-3 fw-bold rounded">MENU</h1><br><br>
+        <h2 class="text-center fw-bold text-success" style="font-family: Cambria, Georgia, serif;">We are Pleased to Serve You with...</h2><br>
+        <p class="fs-5 text-muted italic">Please note that our service hours are from 8 AM to 11 PM daily.</p>
+        
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-success">
+            <h3 class="text-success fw-bold text-uppercase border-bottom pb-2 mb-3">Breakfast Items (8 AM to 12 PM)</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Laal cha (served any time) <span class="text-muted ms-2">.............................</span></div> <div><span class="text-success">₹15</span> <img src="Laal cha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Doodh Cha (served any time) <span class="text-muted ms-2">...........................</span></div> <div><span class="text-success">₹25</span> <img src="Chay lover.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Coffee (served any time) <span class="text-muted ms-2">.............................</span></div> <div><span class="text-success">₹40</span> <img src="Hand Beaten Coffee Recipe _ Indian Cappuccino.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>South Indian Filter Coffee (served any time) <span class="text-muted ms-2">..................</span></div> <div><span class="text-success">₹50</span> <img src="South Indian Filter Coffee.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Sandwich <span class="text-muted ms-2">......................................................</span></div> <div><span class="text-success">₹80</span> <img src="Irresistible Japanese Egg Sandwich_ A Delicious Lunch Treat.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Luchi with Aloor Dum <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹90</span> <img src="Luchi with Aloo Dum.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Radhaballavi with Chholar dal <span class="text-muted ms-2">.....................................</span></div> <div><span class="text-success">₹100</span> <img src="Kochuri Chholar dal.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Porota with Aloor Dum <span class="text-muted ms-2">............................................</span></div> <div><span class="text-success">₹120</span> <img src="AlurDomWithParatha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>South Indian Idli <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹90</span> <img src="Itli recipe.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <h3 class="mt-5 text-dark fw-bold text-uppercase text-center border-bottom pb-2">Lunch & Dinner Options</h3>
+        <p class="text-muted text-center italic mb-4">Available Lunch: 12 PM to 4 PM | Dinner: 7 PM to 11 PM</p>
+
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-secondary">
+            <h4 class="text-dark fw-bold text-start border-bottom pb-2 mb-3"><i class="bi bi-stack text-success"></i> Rice Staples &amp; Biryanis</h4>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Rice <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹70</span> <img src="Plain rice.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fried Rice <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹110</span> <img src="Fried rice.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Jira Rice <span class="text-muted ms-2">....................................................</span></div> <div><span class="text-success">₹120</span> <img src="Jeera Rice Recipe (Restaurant Cumin Rice) - Swasthi's Recipes.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Basanti Polao <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹140</span> <img src="Basanti Pulao.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Paneer Polao <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹180</span> <img src="Paneer Pulao.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chhola-matar Polao <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹140</span> <img src="Chhole Pulao _ Chickpea Pilaf [Video].jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Biryani <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹350</span> <img src="Chicken Biryani.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mutton Biryani <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹550</span> <img src="Mutton Dum Biryani – Kolkata Style Mutton Biryani.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Egg Biryani <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹220</span> <img src="Egg Biryani.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Ilish Biryani <span class="text-muted ms-2">..................................................</span></div> <div><span class="text-success">₹450</span> <img src="Ilish Biryani.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chingri Biryani <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹170</span> <img src="Prawn Biryani.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Enchor Biryani <span class="text-muted ms-2">................................................</span></div><div><span class="text-success">₹160</span> <img src="Instant Pot Jackfruit Spiced Rice (Kathal Biryani).jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <!-- STANDALONE INDIAN BREADS CATEGORY -->
+<div class="p-3 my-4 bg-white rounded shadow-sm border border-secondary">
+    <h4 class="text-dark fw-bold text-start border-bottom pb-2 mb-3"><i class="bi bi-egg text-success"></i> Indian Breads</h4>
+    <ul style="list-style: none; padding: 0;">
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Ruti/Chapati <span class="text-muted ms-2">.............................</span></div><div><span class="text-success">₹25</span> <img src="Chapathi.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Aloor Porota <span class="text-muted ms-2">.................................................</span></div><div><span class="text-success">₹69</span> <img src="Classic Aloo Paratha_ The Ultimate Comfort Food.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Lachha Porota <span class="text-muted ms-2">.............................................</span></div> <div><span class="text-success">₹49</span> <img src="Lachha Paratha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Luchi <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹59</span> <img src="How to make perfect Bengali Luchi.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Butter Naan <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹59</span> <img src="Butter Naan.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Garlic Naan <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹69</span> <img src="garlic naans.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Rumali Ruti <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹29</span> <img src="Romali Rotti.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Tandoori Ruti <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹39</span> <img src="Tandoori Roti.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Stuffed Panner Porota <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹99</span> <img src="Paneer Paratha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Methi Porota <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹69</span> <img src="Methi Paratha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Missi Ruti <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹49</span> <img src="Missi Roti.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Moglai Porota <span class="text-muted ms-2">.....................................................</span></div><div><span class="text-success">₹129</span> <img src="Moglai Porota.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+    </ul>
+</div>
+
+        <!-- BENGAL SELECTION WITH VEG & NON-VEG SUBSECTIONS -->
+<div class="p-3 my-4 bg-white rounded shadow-sm border border-success">
+    <h4 class="text-success fw-bold text-start border-bottom pb-2 mb-3"><i class="bi bi-geo-alt-fill"></i> Bengal Selection</h4>
+    
+    <!-- SUBSECTION: VEGETARIAN TRADITIONS -->
+    <h5 class="text-start fw-bold text-success mt-3 mb-2" style="font-family: Cambria, Georgia, serif; letter-spacing: 0.5px;">🌿 Vegetarian Delicacies</h5>
+    <ul style="list-style: none; padding: 0;">
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Dhoodh Shukto <span class="text-muted ms-2">.................................................</span></div> <div><span class="text-success">₹79</span> <img src="doodh sukto11_26.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Doodh Potol <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹149</span> <img src="Doodh Patol or Milk Parwal.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Potoler Dorma <span class="text-muted ms-2">..................................................</span></div> <div><span class="text-success">₹169</span> <img src="Potol Korma.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chaal Potol <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹129</span> <img src="Chal Potol.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Kolmi Shaak Bhaja <span class="text-muted ms-2">.............................................</span></div> <div><span class="text-success">₹99</span> <img src="Kolmi Shaak Bhaja.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Palong Shaaker Ghonto <span class="text-muted ms-2">..........................................</span></div> <div><span class="text-success">₹109</span> <img src="Palong shaker Ghonto.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Sona Muger Dal <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹99</span> <img src="Bhaja Moong er Daal Recipe _ Bengali Moong Daal Recipe.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Musurir Dal <span class="text-muted ms-2">.............................................</span></div> <div><span class="text-success">₹79</span> <img src="Musoor Dal.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Narkel diye Chholar Dal <span class="text-muted ms-2">.........................................</span></div> <div><span class="text-success">₹129</span> <img src="Cholar Dal.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chanar Koftar Dalna <span class="text-muted ms-2">............................................</span></div> <div><span class="text-success">₹179</span> <img src="Malai Kofta.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mochar Ghonto <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹149</span> <img src="Mochar Ghonto.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Kashmiri Aloor Dum <span class="text-muted ms-2">.............................................</span></div> <div><span class="text-success">₹149</span> <img src="Kashmiri Dum Aloo.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Begun Bhaja <span class="text-muted ms-2">..................................................</span></div> <div><span class="text-success">₹79</span> <img src="Begun-Bhaja-logo-3.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Aloo Posto <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹139</span> <img src="Aloo Posto.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Dhokar Dalna <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹159</span> <img src="Dhokar Dalna.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Veg Tarka <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹129</span> <img src="Veg Tadka.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+
+    </ul>
+
+    <!-- SUBSECTION: NON-VEGETARIAN HERITAGE -->
+    <h5 class="text-start fw-bold text-danger mt-4 mb-2" style="font-family: Cambria, Georgia, serif; letter-spacing: 0.5px;">🍗 Non-Vegetarian Delicacies</h5>
+    <ul style="list-style: none; padding: 0;">
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Shorshe Murgir Tel Jhal <span class="text-muted ms-2">........................................</span></div> <div><span class="text-success">₹299</span> <img src="food1.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Shorshe Ilish Bhapa <span class="text-muted ms-2">............................................</span></div> <div><span class="text-success">₹499</span> <img src="food2.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Niramish Mutton Kosha <span class="text-muted ms-2">..........................................</span></div> <div><span class="text-success">₹599</span> <img src="food3.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Chicken Curry <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹229</span> <img src="Plain Chicken Curry.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Mutton Curry <span class="text-muted ms-2">............................................</span></div> <div><span class="text-success">₹299</span> <img src="Mutton Curry.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Egg Curry <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹129</span> <img src="Egg Curry.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Bharta <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹249</span> <img src="Chicken Bharta.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Kosha <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹279</span> <img src="Chicken Kosha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mutton Kosha <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹349</span> <img src="Mutton Kosha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Do Pyaza <span class="text-muted ms-2">..............................................</span></div> <div><span class="text-success">₹249</span> <img src="Chicken Do Pyaza.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mutton Do Pyaza <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹329</span> <img src="mutton do pyaza.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Chaap <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹279</span> <img src="Chicken Chaap.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mutton Chaap <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹349</span> <img src="Dry Mutton Chaap.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Daak Bungalow <span class="text-muted ms-2">.........................................</span></div> <div><span class="text-success">₹299</span> <img src="Chicken Daak Bungalow.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mutton Daak Bungalow <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹499</span> <img src="Mutton Dak Bungalow.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Daab Chingri <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹379</span> <img src="Daab chingri.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chingri Malai Curry <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹449</span> <img src="Chingri Malai Curry.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chingri Bhapa <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹299</span> <img src="Bhaapa Chingri.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Doi Ilish <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹329</span> <img src="Doi Ilish.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Bhetki Machher Kalia <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹279</span> <img src="Bhetki Mach er Kalia.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Bhetki Paturi <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹249</span> <img src="Bhetki Paturi.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Kaatla Machher Bhuna <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹179</span> <img src="Kaatla Macher Bhuna.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Pomfret Machher Jhaal <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹229</span> <img src="Pomfret Fish Curry.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Egg Tarka <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹159</span> <img src="Egg Tadka.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Tarka <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹229</span> <img src="Chicken Tarka.webp" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Egg Chicken Tarka <span class="text-muted ms-2">...........................................</span></div> <div><span class="text-success">₹259</span> <img src="Egg Chicken Tarka.avif" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+    </ul>
+
+    <!-- SUBSECTION: HERITAGE THALIS & COMBOS -->
+    <h5 class="text-start fw-bold text-dark mt-4 mb-2" style="font-family: Cambria, Georgia, serif; letter-spacing: 0.5px;">🍱 Bengal Thalis &amp; Platters</h5>
+    <ul style="list-style: none; padding: 0;">
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Bengali Veg Thali <span class="text-muted ms-2">.............................................</span></div> <div><span class="text-success">₹299</span> <img src="Bengali Veg Thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fried Rice Aloor Dum combo <span class="text-muted ms-2">.....................................</span></div> <div><span class="text-success">₹199</span> <img src="Fried rice with Aloor Dum.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Basanti Pulao Aloor Dum combo <span class="text-muted ms-2">...................................</span></div> <div><span class="text-success">₹229</span> <img src="Basanti Pulao Aloor Dum.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Porota Aloor Dum Combo <span class="text-muted ms-2">..........................................</span></div> <div><span class="text-success">₹149</span> <img src="Porota Aloo Dum.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken thali <span class="text-muted ms-2">.................................................</span></div> <div><span class="text-success">₹399</span> <img src="Chicken Thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mutton Thali <span class="text-muted ms-2">..................................................</span></div> <div><span class="text-success">₹549</span> <img src="Mutton Thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Egg Thali <span class="text-muted ms-2">.....................................................</span></div> <div><span class="text-success">₹249</span> <img src="Egg Thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Ilish Thali <span class="text-muted ms-2">....................................................</span></div> <div><span class="text-success">₹599</span> <img src="Ilish Thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Bhetki Thali <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹449</span> <img src="Bhetki thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Kaatla Thali <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹349</span> <img src="Kaatla Thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chingri Thali <span class="text-muted ms-2">..................................................</span></div> <div><span class="text-success">₹499</span> <img src="Chingri Thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Pomfret Thali <span class="text-muted ms-2">..................................................</span></div> <div><span class="text-success">₹449</span> <img src="Pomfret thali.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fried Rice Chilli Chicken Combo <span class="text-muted ms-2">..................................</span></div> <div><span class="text-success">₹279</span> <img src="Fried Rice Chilli Chicken.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Basanti Polao Chicken Kosha Combo <span class="text-muted ms-2">..............................</span></div> <div><span class="text-success">₹329</span> <img src="Basanti Polao with Chicken.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Basanti Polao Mutton Kosha Combo <span class="text-muted ms-2">...............................</span></div> <div><span class="text-success">₹399</span> <img src="Basanti Polao with Mutton.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Veg Tarka Ruti Combo <span class="text-muted ms-2">..............................</span></div> <div><span class="text-success">₹169</span> <img src="Veg Tadka Ruti.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Egg Tarka Ruti Combo <span class="text-muted ms-2">..............................</span></div> <div><span class="text-success">₹199</span> <img src="Egg Tarka Ruti.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Tarka Ruti Combo <span class="text-muted ms-2">..............................</span></div> <div><span class="text-success">₹269</span> <img src="Chicken Tadka Ruti.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Egg Chicken Tarka Ruti Combo <span class="text-muted ms-2">..............................</span></div> <div><span class="text-success">₹299</span> <img src="Egg Chicken Tadka Ruti.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+        <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Lachha Porota Chicken Bharta Combo <span class="text-muted ms-2">..............................</span></div> <div><span class="text-success">₹279</span> <img src="Lachha Paratha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+    </ul>
+</div>
+
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-success">
+            <h4 class="text-success fw-bold text-start border-bottom pb-2 mb-3"><i class="bi bi-geo-alt-fill"></i> Punjab Selection</h4>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Punjabi Kulcha <span class="text-muted ms-2">..............................................</span></div> <div><span class="text-success">₹129</span> <img src="Paneer Kulcha.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Punjabi Makke di Roti with Sarso da Saag <span class="text-muted ms-2">........................</span></div> <div><span class="text-success">₹199</span> <img src="MakKai ki roti & saag.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chole Bhature <span class="text-muted ms-2">................................</span></div> <div><span class="text-success">₹149</span> <img src="Chole Bhature.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Garlic Naan Butter Chicken Combo <span class="text-muted ms-2">................................</span></div> <div><span class="text-success">₹299</span> <img src="Butter Chicken with Garlic Naan.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Dal Makhani <span class="text-muted ms-2">................................</span></div> <div><span class="text-success">₹179</span> <img src="Dal Makhni.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Paneer Butter Masala <span class="text-muted ms-2">................................</span></div> <div><span class="text-success">₹229</span> <img src="Paneer Butter Masala.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-success">
+            <h4 class="text-success fw-bold text-start border-bottom pb-2 mb-3"><i class="bi bi-geo-alt-fill"></i> South India Selection</h4>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Masala Dhosa <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹149</span> <img src="Authentic Masala Dosa Recipe – South Indian Breakfast Delight.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Dhosa <span class="text-muted ms-2">.........................................</span></div> <div><span class="text-success">₹119</span> <img src="Plain Dosa.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Sambar <span class="text-muted ms-2">.....................................................</span></div> <div><span class="text-success">₹99</span> <img src="Sambar.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Dhosa with Sambar Combo <span class="text-muted ms-2">.........................................</span></div> <div><span class="text-success">₹179</span> <img src="South Indian Breakfast.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Curd Rice <span class="text-muted ms-2">.........................................</span></div> <div><span class="text-success">₹119</span> <img src="Curd Rice.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Lemon Rice <span class="text-muted ms-2">.........................................</span></div> <div><span class="text-success">₹129</span> <img src="Lemon rice.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Uttapam <span class="text-muted ms-2">.........................................</span></div> <div><span class="text-success">₹139</span> <img src="Uttapam.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-success">
+            <h4 class="text-success fw-bold text-start border-bottom pb-2 mb-3"><i class="bi bi-geo-alt-fill"></i> Western India &amp; General Selection</h4>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Misal Pav <span class="text-muted ms-2">............................................</span></div> <div><span class="text-success">₹129</span> <img src="Misal pav.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Pav Bhaaji <span class="text-muted ms-2">.............................................</span></div> <div><span class="text-success">₹89</span> <img src="Paav bhaji.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Daal Bati Churma <span class="text-muted ms-2">.................................................</span></div> <div><span class="text-success">₹199</span> <img src="Daal Baati Choorma.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Gatte Ki Sabji <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹169</span> <img src="Gatte Ki Sabzi.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Rajasthani Laal Maas <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹399</span> <img src="Laal Maas Recipe.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>GUjarati Kadhi <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹119</span> <img src="Gujarati Kadhi.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Udhiyo <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹189</span> <img src="Gujarati Undhiyu.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Thepla <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹189</span> <img src="Thepla.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-info">
+            <h3 class="text-info fw-bold text-uppercase border-bottom pb-2 mb-3">Snacks (12 PM to 11 PM)</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Papad <span class="text-muted ms-2">.....................................................</span></div> <div><span class="text-success">₹30</span> <img src="Suji Papad.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Pakora <span class="text-muted ms-2">.................................................</span></div> <div><span class="text-success">₹40</span> <img src="chicken pokora.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mutton Pakora <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹79</span> <img src="Mutton Pakoda.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Lollipop <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹89</span> <img src="Chicken Lollipop.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chicken Drumstick <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹75</span> <img src="Spicy Drumsticks.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Dim er Devil <span class="text-muted ms-2">..................................................</span></div> <div><span class="text-success">₹99</span> <img src="Egg Devil.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fish Finger <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹50</span> <img src="Fingers Fish.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fish Fry <span class="text-muted ms-2">......................................................</span></div> <div><span class="text-success">₹60</span> <img src="Fish Fry.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Beguni <span class="text-muted ms-2">.......................................................</span></div> <div><span class="text-success">₹39</span> <img src="Beguni.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Peyaji <span class="text-muted ms-2">.......................................................</span></div> <div><span class="text-success">₹29</span> <img src="Peyanji.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Dal er Bora <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹35</span> <img src="MUSHUR DALER BORA.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Postor Bora <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹49</span> <img src="Postor Bora.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Jhuri Aloo Bhaja <span class="text-muted ms-2">..............................................</span></div> <div><span class="text-success">₹15</span> <img src="Jhuri Aloo bhaja.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Plain Aloo Bhaja <span class="text-muted ms-2">..............................................</span></div> <div><span class="text-success">₹10</span> <img src="Plain Aloo Bhaja.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>South Indian Medu Vada <span class="text-muted ms-2">.......................................</span></div> <div><span class="text-success">₹79</span> <img src="Medu vada.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Pav Bhaaji <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹89</span> <img src="Paav bhaji.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Vada Pav <span class="text-muted ms-2">......................................................</span></div> <div><span class="text-success">₹59</span> <img src="Vada pav.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-warning">
+            <h3 class="text-warning fw-bold text-uppercase border-bottom pb-2 mb-3" style="color: #C9974A !important;">Desserts</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chaler Payesh <span class="text-muted ms-2">................................................</span></div> <div><span class="text-success">₹90</span> <img src="Chaler Payesh or Rice Kheer.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Chhanar Payesh <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹110</span> <img src="Channar Payesh.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Tomato Chutney <span class="text-muted ms-2">..............................................</span></div> <div><span class="text-success">₹49</span> <img src="Tomato Chutney.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Roshogolla <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹25</span> <img src="RASAGULLA_ROSHOGOLLA.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Golapjamun <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹30</span> <img src="Golapjamun.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Jolbhora Sandesh <span class="text-muted ms-2">...............................................</span></div> <div><span class="text-success">₹35</span> <img src="Jolbhora.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Roshmalai <span class="text-muted ms-2">....................................................</span></div> <div><span class="text-success">₹99</span> <img src="RAS MALAI.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Phirni <span class="text-muted ms-2">.......................................................</span></div> <div><span class="text-success">₹90</span> <img src="Phirni.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Mishti Doi <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹79</span> <img src="Mishti Doi.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Icecream <span class="text-muted ms-2">.....................................................</span></div> <div><span class="text-success">₹80</span> <img src="Icecream.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <div class="p-3 my-4 bg-white rounded shadow-sm border border-dark">
+            <h3 class="text-dark fw-bold text-uppercase border-bottom pb-2 mb-3">Drinks</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Coca Cola <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹40</span> <img src="CocaCola.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fanta <span class="text-muted ms-2">.......................................................</span></div> <div><span class="text-success">₹40</span> <img src="Fanta.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Sprite <span class="text-muted ms-2">......................................................</span></div> <div><span class="text-success">₹40</span> <img src="Sprite.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fruit Juice (Seasonal Fruits availability) <span class="text-muted ms-2">.................</span></div> <div><span class="text-success">₹90</span> <img src="Fruit Juice.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Fruit Milk Shake (Seasonal Fruits availability) <span class="text-muted ms-2">............</span></div> <div><span class="text-success">₹119</span> <img src="Mango Milkshake adventure.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+                <li class="d-flex justify-content-between align-items-center fw-bold py-2 border-bottom"><div>Sweet Lassi <span class="text-muted ms-2">...................................................</span></div> <div><span class="text-success">₹79</span> <img src="Lassi.jpg" class="img rounded-pill ms-2 border" width="50" height="50"></div></li>
+            </ul>
+        </div>
+
+        <div class="p-4 my-5 bg-light rounded text-center border border-warning shadow-sm">
+            <label class="fw-bold d-block mb-3 fs-4" style="font-family: Cambria, Georgia, serif;">Hungry? Bring Hajari Thakur's Cooking to Your Doorstep</label> 
+            <button class="btn btn-danger btn-lg px-5 py-3 fw-bold text-uppercase fs-4 rounded-pill shadow-lg custom-order-btn-pop" data-bs-toggle="modal" data-bs-target="#mod" style="border: 3px solid #C9974A; letter-spacing: 1px;">
+                <i class="bi bi-bag-check-fill"></i> Order Online Here
+            </button>
+        </div>
+
+        <div class="modal fade" id="mod">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content text-start" style="background-color: #F7F0E3; border: 2px solid #C9974A;">
+                    <div class="modal-header bg-success text-white p-3">
+                        <h4 class="modal-title fw-bold"><i class="bi bi-cart-fill"></i> Please fill this form to order at your address</h4>
+                        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <form id="order">
+                            <div class="form-floating mb-3">
+                                <input type="text" class="form-control" id="name" placeholder="Name">
+                                <label for="name">Enter Name</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="email" class="form-control" id="email" placeholder="Email">
+                                <label for="email">Enter Email</label>
+                            </div> 
+                            <div class="form-floating mb-3">
+                                <input type="number" class="form-control" id="phone" placeholder="Phone Number">
+                                <label for="phone">Enter Phone Number</label>
+                            </div> 
+                            
+                            <div class="form-floating mb-3">
+                                <select class="form-control" id="menulist" onchange="updateTotalPrice()">
+                                    <option value="Menu" data-price="0">-- Select an item from the menu --</option>
+                                    <optgroup label="Breakfast Options">
+                                        <option value="Laal cha" data-price="15">Laal cha — ₹15</option>
+                                        <option value="Doodh Cha" data-price="25">Doodh Cha — ₹25</option>
+                                        <option value="Coffee" data-price="40">Coffee — ₹40</option>
+                                        <option value="South Indian Filter Coffee" data-price="50">South Indian Filter Coffee — ₹50</option>
+                                        <option value="Sandwich" data-price="80">Sandwich — ₹80</option>
+                                        <option value="Luchi with Aloor Dum" data-price="90">Luchi with Aloor Dum — ₹90</option>
+                                        <option value="Radhaballavi with Chholar dal" data-price="100">Radhaballavi with Chholar dal — ₹100</option>
+                                        <option value="Porota with Aloor Dum" data-price="120">Porota with Aloor Dum — ₹120</option>
+                                        <option value="South Indian Idli" data-price="90">South Indian Idli — ₹90</option>
+                                    </optgroup>
+                                    <optgroup label="Rice Staples &amp; Biryanis">
+                                        <option value="Plain Rice" data-price="79">Plain Rice — ₹79</option>
+                                        <option value="Fried Rice" data-price="110">Fried Rice — ₹110</option>
+                                        <option value="Jira Rice" data-price="120">Jira Rice — ₹120</option>
+                                        <option value="Basanti Polao" data-price="140">Basanti Polao — ₹140</option>
+                                        <option value="Paneer Polao" data-price="180">Paneer Polao — ₹180</option>
+                                        <option value="Chhola-matar Polao" data-price="140">Chhola-matar Polao — ₹140</option>
+                                        <option value="Chicken Biryani" data-price="350">Chicken Biryani — ₹350</option>
+                                        <option value="Mutton Biryani" data-price="550">Mutton Biryani — ₹550</option>
+                                        <option value="Egg Biryani" data-price="220">Egg Biryani — ₹220</option>
+                                        <option value="Ilish Biryani" data-price="450">Ilish Biryani — ₹450</option>
+                                        <option value="Chingri Biryani" data-price="170">Chingri Biryani — ₹170</option>
+                                        <option value="Enchor Biryani" data-price="160">Enchor Biryani — ₹160</option>
+                                    </optgroup>
+                                    <optgroup label="Indian Breads">
+                                        <option value="Plain Ruti/Chapati" data-price="25">Plain Ruti/Chapati — ₹25</option>
+                                        <option value="Aloor Porota" data-price="69">Aloor Porota — ₹69</option>
+                                        <option value="Lachha Porota" data-price="49">Lachha Porota — ₹49</option>
+                                        <option value="Plain Luchi" data-price="59">Plain Luchi — ₹59</option>
+                                        <option value="Butter Naan" data-price="59">Butter Naan — ₹59</option>
+                                        <option value="Garlic Naan" data-price="69">Garlic Naan — ₹69</option>
+                                        <option value="Rumali Ruti" data-price="29">Rumali Ruti — ₹29</option>
+                                        <option value="Tandoori Ruti" data-price="39">Tandoori Ruti — ₹39</option>
+                                        <option value="Stuffed Paneer Porota" data-price="99">Stuffed Paneer Porota — ₹99</option>
+                                        <option value="Methi Porota" data-price="69">Methi Porota — ₹69</option>
+                                        <option value="Missi Ruti" data-price="49">Missi Ruti — ₹49</option>
+                                        <option value="Moglai Porota" data-price="129">Moglai Porota — ₹129</option>
+                                    </optgroup>
+                                    <optgroup label="Bengal Selection — Vegetarian">
+                                        <option value="Dhoodh Shukto" data-price="79">Dhoodh Shukto — ₹79</option>
+                                        <option value="Doodh Potol" data-price="149">Doodh Potol — ₹149</option>
+                                        <option value="Potoler Dorma" data-price="169">Potoler Dorma — ₹169</option>
+                                        <option value="Chaal Potol" data-price="129">Chaal Potol — ₹129</option>
+                                        <option value="Kolmi Shaak Bhaja" data-price="99">Kolmi Shaak Bhaja — ₹99</option>
+                                        <option value="Palong Shaaker Ghonto" data-price="109">Palong Shaaker Ghonto — ₹109</option>
+                                        <option value="Sona Muger Dal" data-price="99">Sona Muger Dal — ₹99</option>
+                                        <option value="Plain Musurir Dal" data-price="79">Plain Musurir Dal — ₹79</option>
+                                        <option value="Narkel diye Chholar Dal" data-price="129">Narkel diye Chholar Dal — ₹129</option>
+                                        <option value="Chanar Koftar Dalna" data-price="179">Chanar Koftar Dalna — ₹179</option>
+                                        <option value="Mochar Ghonto" data-price="149">Mochar Ghonto — ₹149</option>
+                                        <option value="Kashmiri Aloor Dum" data-price="149">Kashmiri Aloor Dum — ₹149</option>
+                                        <option value="Begun Bhaja" data-price="79">Begun Bhaja — ₹79</option>
+                                        <option value="Aloo Posto" data-price="139">Aloo Posto — ₹139</option>
+                                        <option value="Dhokar Dalna" data-price="159">Dhokar Dalna — ₹159</option>
+                                        <option value="Veg Tarka" data-price="129">Veg Tarka — ₹129</option>
+                                    </optgroup>
+
+                                    <optgroup label="Bengal Selection — Non-Vegetarian">
+                                        <option value="Shorshe Murgir Tel Jhal" data-price="299">Shorshe Murgir Tel Jhal — ₹299</option>
+                                        <option value="Shorshe Ilish Bhapa" data-price="499">Shorshe Ilish Bhapa — ₹499</option>
+                                        <option value="Niramish Mutton Kosha" data-price="599">Niramish Mutton Kosha — ₹599</option>
+                                        <option value="Plain Chicken Curry" data-price="229">Plain Chicken Curry — ₹229</option>
+                                        <option value="Plain Mutton Curry" data-price="299">Plain Mutton Curry — ₹299</option>
+                                        <option value="Plain Egg Curry" data-price="129">Plain Egg Curry — ₹129</option>
+                                        <option value="Chicken Bharta" data-price="249">Chicken Bharta — ₹249</option>
+                                        <option value="Chicken Kosha" data-price="279">Chicken Kosha — ₹279</option>
+                                        <option value="Mutton Kosha" data-price="349">Mutton Kosha — ₹349</option>
+                                        <option value="Chicken Do Pyaza" data-price="249">Chicken Do Pyaza — ₹249</option>
+                                        <option value="Mutton Do Pyaza" data-price="329">Mutton Do Pyaza — ₹329</option>
+                                        <option value="Chicken Chaap" data-price="279">Chicken Chaap — ₹279</option>
+                                        <option value="Mutton Chaap" data-price="349">Mutton Chaap — ₹349</option>
+                                        <option value="Chicken Daak Bungalow" data-price="299">Chicken Daak Bungalow — ₹299</option>
+                                        <option value="Mutton Daak Bungalow" data-price="499">Mutton Daak Bungalow — ₹499</option>
+                                        <option value="Daab Chingri" data-price="379">Daab Chingri — ₹379</option>
+                                        <option value="Chingri Malai Curry" data-price="449">Chingri Malai Curry — ₹449</option>
+                                        <option value="Chingri Bhapa" data-price="299">Chingri Bhapa — ₹299</option>
+                                        <option value="Doi Ilish" data-price="329">Doi Ilish — ₹329</option>
+                                        <option value="Bhetki Machher Kalia" data-price="279">Bhetki Machher Kalia — ₹279</option>
+                                        <option value="Bhetki Paturi" data-price="249">Bhetki Paturi — ₹249</option>
+                                        <option value="Kaatla Machher Bhuna" data-price="179">Kaatla Machher Bhuna — ₹179</option>
+                                        <option value="Pomfret Machher Jhaal" data-price="229">Pomfret Machher Jhaal — ₹229</option>
+                                        <option value="Egg Tarka" data-price="159">Egg Tarka — ₹159</option>
+                                        <option value="Chicken Tarka" data-price="229">Chicken Tarka — ₹229</option>
+                                        <option value="Egg Chicken Tarka" data-price="259">Egg Chicken Tarka — ₹259</option>
+                                    </optgroup>
+
+                                    <optgroup label="Bengal Selection — Thalis &amp; Combos">
+                                        <option value="Bengali Veg Thali" data-price="299">Bengali Veg Thali — ₹299</option>
+                                        <option value="Fried Rice Aloor Dum combo" data-price="199">Fried Rice Aloor Dum combo — ₹199</option>
+                                        <option value="Basanti Pulao Aloor Dum combo" data-price="229">Basanti Pulao Aloor Dum combo — ₹229</option>
+                                        <option value="Porota Aloor Dum Combo" data-price="149">Porota Aloor Dum Combo — ₹149</option>
+                                        <option value="Chicken thali" data-price="399">Chicken thali — ₹399</option>
+                                        <option value="Mutton Thali" data-price="549">Mutton Thali — ₹549</option>
+                                        <option value="Egg Thali" data-price="249">Egg Thali — ₹249</option>
+                                        <option value="Ilish Thali" data-price="599">Ilish Thali — ₹599</option>
+                                        <option value="Bhetki Thali" data-price="449">Bhetki Thali — ₹449</option>
+                                        <option value="Kaatla Thali" data-price="349">Kaatla Thali — ₹349</option>
+                                        <option value="Chingri Thali" data-price="499">Chingri Thali — ₹499</option>
+                                        <option value="Pomfret Thali" data-price="449">Pomfret Thali — ₹449</option>
+                                        <option value="Fried Rice Chilli Chicken Combo" data-price="279">Fried Rice Chilli Chicken Combo — ₹279</option>
+                                        <option value="Basanti Polao Chicken Kosha Combo" data-price="329">Basanti Polao Chicken Kosha Combo — ₹329</option>
+                                        <option value="Basanti Polao Mutton Kosha Combo" data-price="399">Basanti Polao Mutton Kosha Combo — ₹399</option>
+                                        <option value="Lachha Porota Chicken Bharta Combo" data-price="279">Lachha Porota Chicken Bharta Combo — ₹279</option>
+                                        <option value="Veg Tarka Ruti Combo" data-price="169">Veg Tarka Ruti Combo — ₹169</option>
+                                        <option value="Egg Tarka Ruti Combo" data-price="199">Egg Tarka Ruti Combo — ₹199</option>
+                                        <option value="Chicken Tarka Ruti Combo" data-price="269">Chicken Tarka Ruti Combo — ₹269</option>
+                                        <option value="Egg Chicken Tarka Ruti Combo" data-price="299">Egg Chicken Tarka Ruti Combo — ₹299</option>
+                                    </optgroup>
+                                    <optgroup label="Punjab Selection">
+                                        <option value="Punjabi Kulcha" data-price="129">Punjabi Kulcha — ₹129</option>
+                                        <option value="Punjabi Makke di Roti with Sarso da Saag" data-price="199">Punjabi Makke di Roti with Sarso da Saag — ₹199</option>
+                                        <option value="Chole Bhature" data-price="149">Chole Bhature — ₹149</option>
+                                        <option value="Dal Makhani" data-price="179">Dal Makhani — ₹179</option>
+                                        <option value="Paneer Butter Masala" data-price="229">Paneer Butter Masala — ₹229</option>
+                                        <option value="Garlic Naan Butter Chicken Combo" data-price="299">Garlic Naan Butter Chicken Combo — ₹299</option>
+                                    </optgroup>
+                                    <optgroup label="South India Selection">
+                                        <option value="Masala Dosa" data-price="149">Masala Dosa — ₹149</option>
+                                        <option value="Plain Dosa" data-price="119">Plain Dosa — ₹119</option>
+                                        <option value="Sambar" data-price="99">Sambar — ₹99</option>
+                                        <option value="Dosa with Sambar Combo" data-price="179">Dosa with Sambar Combo — ₹179</option>
+                                        <option value="Curd Rice" data-price="119">Curd Rice — ₹119</option>
+                                        <option value="Lemon Rice" data-price="129">Lemon Rice — ₹129</option>
+                                        <option value="Uttapam" data-price="139">Uttapam — ₹139</option>
+                                    </optgroup>
+                                    <optgroup label="Western India Selection">
+                                        <option value="Misal Pav" data-price="129">Misal Pav — ₹129</option>
+                                        <option value="Pav Bhaji" data-price="89">Pav Bhaji — ₹89</option>
+                                        <option value="Dal Baati Churma" data-price="199">Dal Baati Churma — ₹199</option>
+                                        <option value="Gatte Ki Sabzi" data-price="169">Gatte Ki Sabzi — ₹169</option>
+                                        <option value="Rajasthani Laal Maas" data-price="399">Rajasthani Laal Maas — ₹399</option>
+                                        <option value="Gujarati Kadhi" data-price="119">Gujarati Kadhi — ₹119</option>
+                                        <option value="Undhiyu" data-price="189">Undhiyu — ₹189</option>
+                                    </optgroup>
+                                    <optgroup label="Snacks Menu">
+                                        <option value="Papad" data-price="30">Papad — ₹30</option>
+                                        <option value="Chicken Pakora" data-price="40">Chicken Pakora — ₹40</option>
+                                        <option value="Mutton Pakora" data-price="79">Mutton Pakora — ₹79</option>
+                                        <option value="Chicken Lollipop" data-price="89">Chicken Lollipop — ₹89</option>
+                                        <option value="Chicken Drumstick" data-price="75">Chicken Drumstick — ₹75</option>
+                                        <option value="Dim er Devil" data-price="99">Dim er Devil — ₹99</option>
+                                        <option value="Fish Finger" data-price="50">Fish Finger — ₹50</option>
+                                        <option value="Fish Fry" data-price="60">Fish Fry — ₹60</option>
+                                        <option value="Beguni" data-price="39">Beguni — ₹39</option>
+                                        <option value="Peyaji" data-price="29">Peyaji — ₹29</option>
+                                        <option value="Dal er Bora" data-price="39">Dal er Bora — ₹39</option>
+                                        <option value="Postor Bora" data-price="49">Postor Bora — ₹49</option>
+                                        <option value="Jhuri Aloo Bhaja" data-price="15">Jhuri Aloo Bhaja — ₹15</option>
+                                        <option value="Plain Aloo Bhaja" data-price="10">Plain Aloo Bhaja — ₹10</option>
+                                        <option value="South Indian Medu Vada" data-price="79">South Indian Medu Vada — ₹79</option>
+                                        <option value="Pav Bhaaji" data-price="89">Pav Bhaaji — ₹89</option>
+                                        <option value="Vada Pav" data-price="59">Vada Pav — ₹59</option>
+                                    </optgroup>
+                                    <optgroup label="Dessert Delicacies">
+                                        <option value="Chaler Payesh" data-price="90">Chaler Payesh — ₹90</option>
+                                        <option value="Chhanar Payesh" data-price="110">Chhanar Payesh — ₹110</option>
+                                        <option value="Tomato Chutney" data-price="49">Tomato Chutney — ₹49</option>
+                                        <option value="Roshogolla" data-price="25">Roshogolla — ₹25</option>
+                                        <option value="Golapjamun" data-price="30">Golapjamun — ₹30</option>
+                                        <option value="Jolbhora Sandesh" data-price="35">Jolbhora Sandesh — ₹35</option>
+                                        <option value="Roshmalai" data-price="99">Roshmalai — ₹99</option>
+                                        <option value="Phirni" data-price="90">Phirni — ₹90</option>
+                                        <option value="Mishti Doi" data-price="79">Mishti Doi — ₹79</option>
+                                        <option value="Icecream" data-price="80">Icecream — ₹80</option>
+                                    </optgroup>
+                                    <optgroup label="Drinks Selection">
+                                        <option value="Coca Cola" data-price="40">Coca Cola — ₹40</option>
+                                        <option value="Fanta" data-price="40">Fanta — ₹40</option>
+                                        <option value="Sprite" data-price="40">Sprite — ₹40</option>
+                                        <option value="Fruit Juice" data-price="90">Fruit Juice — ₹90</option>
+                                        <option value="Fruit Milk Shake" data-price="119">Fruit Milk Shake — ₹119</option>
+                                        <option value="Sweet Lassi" data-price="79">Fruit Milk Shake — ₹79</option>
+                                    </optgroup>
+                                </select>
+                                <label for="menulist">Select Dish</label>
+                            </div> <br>
+
+                            <div class="d-flex justify-content-center align-items-center gap-3 mt-2 mb-3">
+                                <h5 class="bg-success text-white p-2 rounded m-0">Number of items</h5>
+                                <button type="button" class="btn btn-danger font-weight-bold" onclick="decreaseQty()">-</button>
+                                <span id="qty" class="fw-bold fs-5 px-2">1</span>
+                                <button type="button" class="btn btn-success font-weight-bold" onclick="increaseQty()">+</button>
+                            </div>
+
+                            <div class="text-center my-3 bg-white p-3 rounded border border-success" id="totalPriceBlock">
+                                <h5 class="m-0 text-muted">Total Amount: <span id="totalPrice" class="fw-bold text-success fs-4">₹0</span></h5>
+                            </div>
+
+                            <div class="form-floating">
+                                <textarea class="form-control" id="address" placeholder="Enter Address"></textarea>
+                                <label for="address">Enter Address</label>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-success px-4" id="submit">Submit Order</button>
+                        <button class="btn btn-secondary" id="cancel" data-bs-dismiss="modal">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br><br>
+    </div>
+
+    <div id="gallery" class="container mb-5">
+        <h1 class="bg-success text-center text-white p-3 rounded" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">A Glimpse of Our Food, Moments &amp; Ambience</h1>
+        <div class="card p-3 shadow-sm">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="card-body p-2"><img src="Bibhutibhushan_Bandopadhyay.jpg" class="img thumbnail border rounded" width="200" style="height:150px; object-fit:cover;"></div>
+                    <div class="card-footer bg-transparent border-0"><button class="btn btn-success text-white btn-sm w-100">Author Bibhutibhushan Bandopadhyay</button></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-body p-2"><img src="hotel1.webp" class="img thumbnail border rounded" width="100%" style="height:150px; object-fit:cover;"></div>
+                    <div class="card-footer bg-transparent border-0"><button class="btn btn-success text-white btn-sm w-100">Ambience</button></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-body p-2"><img src="hotel2.jpg" class="img thumbnail border rounded" width="100%" style="height:150px; object-fit:cover;"></div>
+                    <div class="card-footer bg-transparent border-0"><button class="btn btn-success text-white btn-sm w-100">Wall Art</button></div>
+                </div>
+            </div>
+            <div class="row g-3 mt-2">
+                <div class="col-md-4">
+                    <div class="card-body p-2"><img src="hotel3.jpg" class="img-thumbnail border rounded" width="100%" style="height:150px; object-fit:cover;"></div>
+                    <div class="card-footer bg-transparent border-0"><button class="btn btn-success text-white btn-sm w-100">Table</button></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-body p-2"><img src="hotel4.webp" class="img-thumbnail border rounded" width="150" style="height:150px; object-fit:cover;"></div>
+                    <div class="card-footer bg-transparent border-0"><button class="btn btn-success text-white btn-sm w-100">Book</button></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-body p-2"><img src="hotel6.avif" class="img-thumbnail border rounded" width="100%" style="height:150px; object-fit:cover;"></div>
+                    <div class="card-footer bg-transparent border-0"><button class="btn btn-success text-white btn-sm w-100">Exterior</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-top">
+        <div class="container">
+            <div class="row gy-4">
+
+                <div class="col-md-4">
+                    <div class="footer-brand">
+                        <img src="logo.png" class="rounded-pill" width="45" height="45" alt="Adarsha Hindu Hotel">
+                        <h4>Adarsha Hindu Hotel</h4>
+                    </div>
+                    <p class="footer-tagline">A tribute to Hajari Thakur's dream — honest food, honest hearts, and a kitchen that empowers women.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-2">
+                    <h5 class="footer-heading">Explore</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="bi bi-chevron-right"></i> Home</a></li>
+                        <li><a href="#about"><i class="bi bi-chevron-right"></i> About</a></li>
+                        <li><a href="#menu"><i class="bi bi-chevron-right"></i> Menu</a></li>
+                        <li><a href="#gallery"><i class="bi bi-chevron-right"></i> Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5 class="footer-heading">Service Hours</h5>
+                    <ul class="footer-hours">
+                        <li><span>Breakfast</span><span>8 AM – 12 PM</span></li>
+                        <li><span>Lunch</span><span>12 PM – 4 PM</span></li>
+                        <li><span>Dinner</span><span>7 PM – 11 PM</span></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5 class="footer-heading">Reach Us</h5>
+                    <ul class="footer-contact">
+                        <li><i class="bi bi-telephone-fill"></i> +91-9123456780</li>
+                        <li><i class="bi bi-envelope-fill"></i> info@adarshahinduhotel.com</li>
+                        <li><i class="bi bi-geo-alt-fill"></i> 12/3 College Street, Kolkata 700073</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span id="footerYear"></span> Adarsha Hindu Hotel · Inspired by Bibhutibhushan Bandopadhyay's <em>Adarsha Hindu Hotel</em></p>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+</footer>
+    <script src="index.js"></script>
+</body>
+
+</html>

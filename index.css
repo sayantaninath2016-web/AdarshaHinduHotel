@@ -1,0 +1,994 @@
+/* =============================================
+   ADARSHA HINDU HOTEL — index.css
+   Vintage Bengali Literary Aesthetic
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* =============================================
+   ROOT VARIABLES + BOOTSTRAP OVERRIDES
+   ============================================= */
+:root {
+    --cream:        #F7F0E3;
+    --parchment:    #EDE0C4;
+    --amber:        #C9974A;
+    --amber-dark:   #A07830;
+    --green:        #1B4332;
+    --green-mid:    #2D6A4F;
+    --brown:        #3B1F0E;
+    --brown-light:  #6B3F23;
+    --text:         #2C1810;
+    --text-light:   #5C3D2E;
+    --shadow-sm:    rgba(27, 67, 50, 0.10);
+    --shadow-md:    rgba(27, 67, 50, 0.18);
+    --shadow-lg:    rgba(27, 67, 50, 0.30);
+
+    /* Override Bootstrap success tokens so bg-success, text-success,
+       border-success, btn-success all use our brand green */
+    --bs-success:           #2D6A4F;
+    --bs-success-rgb:       45, 106, 79;
+    --bs-success-bg-subtle: #d0e8db;
+    --bs-success-border-subtle: #a8d0ba;
+    --bs-btn-bg:            #2D6A4F;
+    --bs-btn-border-color:  #2D6A4F;
+    --bs-btn-hover-bg:      #1B4332;
+    --bs-btn-hover-border-color: #1B4332;
+}
+
+/* =============================================
+   BASE
+   ============================================= */
+html { scroll-behavior: smooth; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    font-family: 'Crimson Text', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.75;
+    background-color: var(--cream);
+    color: var(--text);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+p { font-family: 'Crimson Text', Georgia, serif; }
+
+/* =============================================
+   NAVBAR
+   ============================================= */
+.navbar {
+    background-color: var(--green) !important;
+    border-bottom: 3px solid var(--amber) !important;
+    box-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+    padding: 0.65rem 1.5rem;
+    min-height: 76px;
+}
+.navbar-brand {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 1.2rem !important;
+    letter-spacing: 0.5px;
+    color: var(--parchment) !important;
+}
+.navbar-brand img {
+    border: 2px solid var(--amber);
+}
+.navbar .nav-link {
+    font-family: 'Crimson Text', serif;
+    font-size: 1.05rem;
+    color: var(--parchment) !important;
+    padding: 0.5rem 1rem !important;
+    letter-spacing: 0.3px;
+    transition: color 0.2s;
+}
+.navbar .nav-link:hover {
+    color: var(--amber) !important;
+}
+.navbar .btn-danger {
+    background-color: #c0392b !important;
+    border-color: #fff !important;
+    font-family: 'Crimson Text', serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    padding: 0.5rem 1.1rem;
+    transition: background-color 0.2s, transform 0.15s;
+}
+.navbar .btn-danger:hover {
+    background-color: #962d22 !important;
+    transform: scale(1.04);
+}
+
+/* =============================================
+   OFFCANVAS
+   ============================================= */
+.offcanvas {
+    background-color: var(--cream) !important;
+    border-left: 3px solid var(--amber) !important;
+}
+.offcanvas-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+}
+.offcanvas-body p {
+    font-size: 0.98rem;
+    color: var(--text-light);
+    line-height: 1.65;
+}
+.offcanvas-body strong {
+    color: var(--text);
+}
+.offcanvas-body textarea.form-control {
+    border: 1px solid var(--amber);
+    background-color: #fff;
+    border-radius: 6px;
+    font-family: 'Crimson Text', serif;
+    font-size: 0.95rem;
+    resize: vertical;
+}
+.offcanvas-body textarea.form-control:focus {
+    border-color: var(--amber);
+    box-shadow: 0 0 0 3px rgba(201, 151, 74, 0.25);
+}
+.offcanvas-body .btn-success {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.5px;
+    padding: 0.6rem 1.5rem;
+    border-radius: 6px;
+}
+
+/* =============================================
+   FOOD SEARCH BAR
+   ============================================= */
+.food-search-container {
+    position: sticky;
+    top: 76px;
+    z-index: 998;
+    background: linear-gradient(to bottom, var(--cream), rgba(247, 240, 227, 0.96));
+    padding: 14px 20px;
+    border-bottom: 2px solid var(--amber);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    backdrop-filter: blur(4px);
+}
+#foodSearch {
+    max-width: 680px;
+    margin: 0 auto;
+    display: block;
+    border: 2px solid var(--amber) !important;
+    border-radius: 30px !important;
+    padding: 10px 22px !important;
+    font-family: 'Crimson Text', serif;
+    font-size: 1.02rem;
+    background-color: #fff;
+    color: var(--text);
+    box-shadow: none !important;
+    transition: box-shadow 0.25s, border-color 0.2s;
+}
+#foodSearch:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(201, 151, 74, 0.25) !important;
+    border-color: var(--amber-dark) !important;
+}
+
+/* =============================================
+   HOME — HERO
+   ============================================= */
+#home > div:first-child {
+    padding-top: 5.5rem;
+    background: linear-gradient(135deg, var(--cream) 55%, var(--parchment) 100%);
+    border-bottom: 1px solid var(--parchment);
+}
+.hero-layout {
+    gap: 2.5rem;
+}
+.hero-layout h1 {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 1.9rem !important;
+    line-height: 1.5 !important;
+    color: var(--brown) !important;
+}
+.hero-layout h1 .text-success {
+    color: var(--green) !important;
+}
+.hero-layout img {
+    box-shadow: 0 8px 30px var(--shadow-md);
+    transition: transform 0.4s;
+}
+.hero-layout img:hover {
+    transform: scale(1.025);
+}
+
+/* Welcome banner */
+#home h2.bg-warning {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.75rem !important;
+    letter-spacing: 1px;
+    color: var(--brown) !important;
+    background-color: var(--amber) !important;
+    border-top: 2px solid var(--amber-dark);
+    border-bottom: 2px solid var(--amber-dark);
+}
+#home h2.bg-warning .text-success {
+    color: var(--green) !important;
+}
+
+/* Intro paragraphs */
+#home .container.mt-4 p.fs-5 {
+    font-size: 1.1rem !important;
+    color: var(--text-light);
+    line-height: 1.85;
+    max-width: 780px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =============================================
+   SOCIAL MISSION BLOCK
+   ============================================= */
+#home .container.my-5 > div {
+    border-radius: 10px !important;
+    border-left: 6px solid var(--green) !important;
+    box-shadow: 0 4px 20px var(--shadow-sm) !important;
+    background-color: #fff !important;
+}
+#home .container.my-5 h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    letter-spacing: 0.3px;
+}
+#home .container.my-5 p.fs-5 {
+    font-size: 1.08rem !important;
+    line-height: 1.8;
+    color: var(--text-light);
+}
+
+/* Mission cards */
+.container.mb-5 .col-md-4 .card {
+    border-radius: 10px !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border-color: rgba(45, 106, 79, 0.3) !important;
+    overflow: hidden;
+}
+.container.mb-5 .col-md-4 .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px var(--shadow-md) !important;
+}
+.container.mb-5 .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--green) !important;
+}
+.container.mb-5 .card-text {
+    font-family: 'Crimson Text', serif;
+    font-size: 1.02rem !important;
+    line-height: 1.7;
+}
+.container.mb-5 .card-body > div.rounded-circle {
+    background-color: var(--green) !important;
+    box-shadow: 0 3px 10px var(--shadow-sm);
+}
+
+/* =============================================
+   TESTIMONIAL CAROUSEL
+   ============================================= */
+#car.carousel {
+    background-color: var(--parchment) !important;
+    border-top: 2px solid var(--amber) !important;
+    border-bottom: 2px solid var(--amber) !important;
+    padding: 2.5rem 1.5rem 3.5rem !important;
+}
+#car .bg-success h1 {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.8rem !important;
+    letter-spacing: 0.5px;
+    background-color: var(--green) !important;
+    padding: 0.75rem 1.5rem;
+    margin: 0 0 1.5rem;
+}
+#car .carousel-inner {
+    max-width: 640px;
+    margin: 0 auto;
+    padding-bottom: 2.5rem;
+}
+#car .card {
+    background-color: #fffdf8 !important;
+    border: 1px solid var(--parchment) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 18px var(--shadow-sm) !important;
+    padding: 1.5rem 2rem;
+}
+#car .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#car .card-body img {
+    border: 3px solid var(--amber) !important;
+    object-fit: cover;
+    box-shadow: 0 3px 12px var(--shadow-sm);
+}
+#car .card-body p.fs-5 {
+    font-family: 'Crimson Text', serif;
+    font-style: italic;
+    font-size: 1.1rem !important;
+    color: var(--text-light);
+    line-height: 1.75;
+    max-width: 480px;
+    margin: 1rem 0;
+}
+#car .badge.bg-success {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 0.9rem !important;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    padding: 0.4rem 0.9rem;
+    background-color: var(--green) !important;
+}
+#car .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--brown-light);
+    border: none;
+    opacity: 0.45;
+    margin: 0 4px;
+    transition: opacity 0.2s, background-color 0.2s;
+}
+#car .carousel-indicators button.active {
+    background-color: var(--green);
+    opacity: 1;
+}
+#car .carousel-control-prev-icon,
+#car .carousel-control-next-icon {
+    background-color: var(--green);
+    border-radius: 50%;
+    padding: 10px;
+    background-size: 60%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+/* =============================================
+   ABOUT SECTION
+   ============================================= */
+#about h1.bg-success {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 2.1rem !important;
+    letter-spacing: 1.5px;
+    background-color: var(--green) !important;
+    border-bottom: 3px solid var(--amber);
+}
+#about .container h1 {
+    font-family: 'Playfair Display', serif;
+}
+#about .container h1 .text-success {
+    color: var(--green) !important;
+}
+#about .container h4 {
+    color: var(--green-mid);
+    font-family: 'Crimson Text', serif;
+    font-size: 1.1rem;
+}
+#about .container h5 {
+    color: var(--brown-light);
+    font-family: 'Crimson Text', serif;
+}
+#about h3.text-success {
+    color: var(--green) !important;
+    font-family: 'Playfair Display', serif;
+}
+#about h1 u {
+    text-decoration-color: var(--amber);
+    text-underline-offset: 6px;
+}
+#about p.fs-5 {
+    font-size: 1.07rem !important;
+    color: var(--text-light);
+    line-height: 1.85;
+}
+
+/* =============================================
+   MENU SECTION
+   ============================================= */
+#menu {
+    padding-bottom: 2rem;
+}
+#menu h1.bg-warning {
+    font-family: 'Playfair Display', serif !important;
+    letter-spacing: 2px !important;
+    font-size: 2rem !important;
+    color: var(--brown) !important;
+    background-color: var(--amber) !important;
+    border-top: 3px solid var(--amber-dark);
+    border-bottom: 3px solid var(--amber-dark);
+    text-shadow: none;
+}
+#menu h2.text-success {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.5rem !important;
+    color: var(--green) !important;
+}
+#menu > p.fs-5 {
+    font-family: 'Crimson Text', serif;
+    color: var(--brown-light);
+    font-style: italic;
+    font-size: 1rem !important;
+}
+
+/* Menu category blocks */
+#menu .p-3.bg-white.rounded {
+    background-color: #fffdf8 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 3px 18px var(--shadow-sm) !important;
+    transition: box-shadow 0.25s;
+    overflow: hidden;
+}
+#menu .p-3.bg-white.rounded:hover {
+    box-shadow: 0 6px 28px var(--shadow-md) !important;
+}
+
+/* Category block headers */
+#menu h3.text-success,
+#menu h3.text-info,
+#menu h3.text-warning,
+#menu h3.text-dark {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.25rem !important;
+    letter-spacing: 1.5px;
+    padding-bottom: 0.6rem !important;
+    margin-bottom: 1rem !important;
+}
+#menu h3.text-success  { color: var(--green)  !important; border-color: var(--green)  !important; }
+#menu h3.text-info     { color: #1a6080       !important; border-color: #1a6080       !important; }
+#menu h3.text-warning  { color: var(--amber-dark) !important; border-color: var(--amber) !important; }
+#menu h3.text-dark     { color: var(--brown)  !important; border-color: var(--brown)  !important; }
+
+#menu h4.text-success,
+#menu h4.text-dark {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.1rem !important;
+    letter-spacing: 0.8px;
+}
+#menu h4.text-success { color: var(--green) !important; }
+#menu h4.text-dark    { color: var(--brown) !important; }
+
+#menu h5 {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 0.98rem !important;
+    letter-spacing: 0.5px;
+}
+
+/* Section label icons */
+#menu h3 i, #menu h4 i {
+    margin-right: 6px;
+    opacity: 0.8;
+}
+
+/* Menu list items */
+#menu ul li.d-flex {
+    padding: 10px 6px !important;
+    transition: background-color 0.15s, padding-left 0.15s;
+    border-radius: 5px;
+    align-items: center !important;
+}
+#menu ul li.d-flex:hover {
+    background-color: rgba(201, 151, 74, 0.07);
+    padding-left: 12px !important;
+}
+
+/* Item name text */
+#menu ul li.d-flex > div:first-child {
+    font-family: 'Crimson Text', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+/* Price badge */
+#menu ul li.d-flex .text-success {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem !important;
+    font-weight: 700;
+    color: var(--green) !important;
+    white-space: nowrap;
+    margin-right: 8px;
+}
+
+/* Menu item thumbnail */
+#menu ul li.d-flex img.rounded-pill {
+    border: 2px solid var(--parchment) !important;
+    object-fit: cover;
+    transition: transform 0.2s, border-color 0.2s;
+    box-shadow: 0 1px 6px var(--shadow-sm);
+}
+#menu ul li.d-flex:hover img.rounded-pill {
+    transform: scale(1.1);
+    border-color: var(--amber) !important;
+}
+
+/* Dotted dividers on menu items */
+#menu ul li.border-bottom {
+    border-bottom-color: var(--parchment) !important;
+    border-bottom-style: dotted !important;
+}
+
+/* Lunch & Dinner sub-header */
+#menu h3.mt-5.text-dark {
+    font-family: 'Playfair Display', serif !important;
+    color: var(--brown) !important;
+    font-size: 1.4rem !important;
+    letter-spacing: 1px;
+    border-bottom-color: var(--amber) !important;
+}
+#menu p.text-muted.text-center {
+    font-family: 'Crimson Text', serif;
+    font-style: italic;
+    font-size: 0.97rem;
+    color: var(--brown-light) !important;
+}
+
+/* =============================================
+   ORDER CTA BLOCK
+   ============================================= */
+#menu .p-4.my-5.bg-light.rounded {
+    background: linear-gradient(135deg, var(--parchment) 0%, #e4d4ae 100%) !important;
+    border: 2px solid var(--amber) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 24px rgba(201, 151, 74, 0.22) !important;
+}
+#menu .p-4.my-5 label {
+    font-family: 'Playfair Display', serif !important;
+    color: var(--brown) !important;
+    font-size: 1.35rem !important;
+    letter-spacing: 0.3px;
+}
+
+/* The big order button */
+.custom-order-btn-pop {
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%) !important;
+    color: var(--parchment) !important;
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.3rem !important;
+    font-weight: 700 !important;
+    padding: 1rem 3.5rem !important;
+    border: 3px solid var(--amber) !important;
+    border-radius: 50px !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase !important;
+    box-shadow: 0 6px 25px var(--shadow-lg) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    animation: order-pulse 2.8s ease-in-out infinite;
+}
+.custom-order-btn-pop:hover {
+    background: linear-gradient(135deg, var(--green-mid) 0%, #52B788 100%) !important;
+    color: #fff !important;
+    transform: translateY(-4px) scale(1.04) !important;
+    box-shadow: 0 12px 36px var(--shadow-lg) !important;
+    animation: none !important;
+}
+@keyframes order-pulse {
+    0%, 100% { box-shadow: 0 6px 25px rgba(27, 67, 50, 0.40); }
+    50%       { box-shadow: 0 6px 35px rgba(201, 151, 74, 0.65); }
+}
+
+/* =============================================
+   ORDER MODAL
+   ============================================= */
+.modal-content {
+    background-color: var(--cream) !important;
+    border: 2px solid var(--amber) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+.modal-header.bg-success {
+    background-color: var(--green) !important;
+    border-bottom: 3px solid var(--amber) !important;
+}
+.modal-header .modal-title,
+.modal-header h4 {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.15rem !important;
+    color: var(--parchment) !important;
+    letter-spacing: 0.3px;
+}
+.modal-body label {
+    font-family: 'Crimson Text', serif;
+    color: var(--text-light);
+}
+.modal-body .form-control {
+    border-color: #d4c4a0;
+    background-color: #fff;
+    font-family: 'Crimson Text', serif;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.modal-body .form-control:focus {
+    border-color: var(--amber) !important;
+    box-shadow: 0 0 0 3px rgba(201, 151, 74, 0.25) !important;
+}
+
+/* Qty control row */
+.modal-body .d-flex.justify-content-center h5.bg-success {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 0.9rem !important;
+    background-color: var(--green) !important;
+    border-radius: 6px;
+    padding: 0.4rem 0.9rem !important;
+    letter-spacing: 0.3px;
+}
+.modal-body .btn-danger {
+    background-color: #b0392b !important;
+    border: none !important;
+    width: 36px;
+    height: 36px;
+    border-radius: 50% !important;
+    font-size: 1.1rem !important;
+    font-weight: 700;
+    padding: 0 !important;
+    transition: background-color 0.2s, transform 0.15s;
+}
+.modal-body .btn-danger:hover {
+    background-color: #862b1e !important;
+    transform: scale(1.1);
+}
+.modal-body .btn-success {
+    background-color: var(--amber) !important;
+    border: none !important;
+    color: var(--brown) !important;
+    width: 36px;
+    height: 36px;
+    border-radius: 50% !important;
+    font-size: 1.1rem !important;
+    font-weight: 700;
+    padding: 0 !important;
+    transition: background-color 0.2s, transform 0.15s;
+}
+.modal-body .btn-success:hover {
+    background-color: var(--amber-dark) !important;
+    color: #fff !important;
+    transform: scale(1.1);
+}
+#qty {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--green);
+    min-width: 2.2rem;
+    text-align: center;
+    display: inline-block;
+}
+
+/* Total price display */
+#totalPriceBlock {
+    background: linear-gradient(to right, #f5edd5, #fff) !important;
+    border: 2px solid var(--amber) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 8px rgba(201, 151, 74, 0.12) !important;
+}
+#totalPriceBlock h5 {
+    font-family: 'Crimson Text', serif;
+    font-size: 1.1rem !important;
+    color: var(--text-light);
+    margin: 0;
+}
+#totalPrice {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.5rem !important;
+    font-weight: 700;
+    color: var(--green) !important;
+}
+
+/* Modal footer buttons */
+.modal-footer #submit {
+    background-color: var(--green) !important;
+    border-color: var(--green) !important;
+    color: var(--parchment) !important;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.5px;
+    padding: 0.5rem 1.8rem;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.15s;
+}
+.modal-footer #submit:hover {
+    background-color: var(--green-mid) !important;
+    transform: scale(1.03);
+}
+.modal-footer #cancel {
+    font-family: 'Crimson Text', serif;
+    color: var(--brown-light);
+    background: transparent;
+    border: 1px solid #d4c4a0;
+    padding: 0.5rem 1.2rem;
+    border-radius: 6px;
+}
+.modal-footer #cancel:hover {
+    background-color: var(--parchment);
+}
+
+/* =============================================
+   GALLERY
+   ============================================= */
+#gallery h1.bg-success {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.9rem !important;
+    letter-spacing: 1px;
+    background-color: var(--green) !important;
+    border-top: 3px solid var(--amber);
+    border-bottom: 3px solid var(--amber);
+}
+#gallery .card {
+    border-radius: 10px !important;
+    box-shadow: 0 3px 14px var(--shadow-sm) !important;
+    overflow: hidden;
+    transition: box-shadow 0.25s;
+}
+#gallery .card:hover {
+    box-shadow: 0 8px 28px var(--shadow-md) !important;
+}
+#gallery .card-body {
+    padding: 0 !important;
+    overflow: hidden;
+}
+#gallery .card-body img {
+    width: 100%;
+    height: 180px !important;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s;
+}
+#gallery .card:hover img {
+    transform: scale(1.06);
+}
+#gallery .card-footer {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+#gallery .btn.btn-success {
+    background-color: var(--green) !important;
+    border: none !important;
+    font-family: 'Crimson Text', serif;
+    font-size: 0.88rem;
+    border-radius: 0 !important;
+    width: 100%;
+    padding: 0.45rem 0.5rem;
+    color: var(--parchment) !important;
+    letter-spacing: 0.2px;
+    transition: background-color 0.2s;
+}
+#gallery .btn.btn-success:hover {
+    background-color: var(--green-mid) !important;
+}
+
+/* =============================================
+   FORMS — Global input refinement
+   ============================================= */
+.form-floating > .form-control,
+.form-floating > .form-select {
+    border-radius: 6px;
+}
+select.form-control option {
+    font-family: 'Crimson Text', serif;
+    font-size: 0.98rem;
+}
+select.form-control optgroup {
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+}
+
+/* =============================================
+   GENERAL BOOTSTRAP OVERRIDES
+   ============================================= */
+.btn-success {
+    background-color: var(--green-mid) !important;
+    border-color: var(--green-mid) !important;
+}
+.btn-success:hover {
+    background-color: var(--green) !important;
+    border-color: var(--green) !important;
+}
+.text-success { color: var(--green) !important; }
+.bg-success   { background-color: var(--green) !important; }
+.border-success { border-color: rgba(45, 106, 79, 0.4) !important; }
+.bg-warning   { background-color: var(--amber) !important; }
+.shadow-sm    { box-shadow: 0 2px 10px var(--shadow-sm) !important; }
+.shadow-lg    { box-shadow: 0 6px 24px var(--shadow-md) !important; }
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 992px) {
+    .hero-layout {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        padding: 1.5rem !important;
+    }
+    .hero-layout h1 {
+        text-align: center !important;
+        font-size: 1.65rem !important;
+    }
+}
+@media (max-width: 768px) {
+    .hero-layout h1 { font-size: 1.45rem !important; }
+    #menu { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .custom-order-btn-pop { font-size: 1.1rem !important; padding: 0.85rem 2rem !important; }
+    #gallery .card-body img { height: 140px !important; }
+}
+@media (max-width: 480px) {
+    .hero-layout h1 { font-size: 1.25rem !important; }
+    .navbar-brand { font-size: 1rem !important; }
+}
+/* =============================================
+   FOOTER
+   ============================================= */
+.site-footer {
+    position: relative;
+    background-color: var(--green);
+    color: var(--parchment);
+    margin-top: 2rem;
+}
+.footer-top {
+    padding: 3rem 0 2rem;
+    border-top: 3px solid var(--amber);
+}
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+.footer-brand img { border: 2px solid var(--amber); }
+.footer-brand h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--parchment);
+    font-size: 1.25rem;
+    margin: 0;
+}
+.footer-tagline {
+    font-family: 'Crimson Text', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #d8c8b0;
+    line-height: 1.6;
+    max-width: 320px;
+}
+.footer-socials {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: rgba(201, 151, 74, 0.15);
+    border: 1px solid var(--amber);
+    color: var(--amber);
+    font-size: 1.05rem;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+.footer-socials a:hover {
+    background-color: var(--amber);
+    color: var(--brown);
+    transform: translateY(-3px);
+}
+.footer-heading {
+    font-family: 'Playfair Display', serif;
+    color: var(--amber);
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+    letter-spacing: 0.5px;
+}
+.footer-links, .footer-hours, .footer-contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-links li { margin-bottom: 0.6rem; }
+.footer-links a {
+    color: #e3d6bf;
+    text-decoration: none;
+    font-family: 'Crimson Text', serif;
+    font-size: 0.98rem;
+    transition: color 0.2s, padding-left 0.2s;
+    display: inline-block;
+}
+.footer-links a i {
+    font-size: 0.7rem;
+    margin-right: 4px;
+    color: var(--amber);
+}
+.footer-links a:hover {
+    color: var(--amber);
+    padding-left: 4px;
+}
+.footer-hours li {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Crimson Text', serif;
+    font-size: 0.95rem;
+    color: #e3d6bf;
+    padding: 0.4rem 0;
+    border-bottom: 1px dotted rgba(201, 151, 74, 0.25);
+}
+.footer-hours li span:first-child {
+    color: var(--amber);
+    font-weight: 600;
+}
+.footer-contact li {
+    font-family: 'Crimson Text', serif;
+    font-size: 0.95rem;
+    color: #e3d6bf;
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+}
+.footer-contact li i {
+    color: var(--amber);
+    margin-right: 8px;
+    width: 16px;
+    text-align: center;
+}
+.footer-bottom {
+    border-top: 1px solid rgba(201, 151, 74, 0.3);
+    padding: 1.1rem 1rem;
+    text-align: center;
+}
+.footer-bottom p {
+    margin: 0;
+    font-family: 'Crimson Text', serif;
+    font-size: 0.9rem;
+    color: #c9b89a;
+}
+.footer-bottom em {
+    color: var(--amber);
+    font-style: italic;
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--green);
+    color: var(--parchment);
+    border: 2px solid var(--amber);
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: opacity 0.3s, transform 0.3s, background-color 0.2s, visibility 0.3s;
+    z-index: 999;
+    cursor: pointer;
+}
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.back-to-top:hover {
+    background-color: var(--green-mid);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .footer-top { padding: 2rem 0 1.5rem; text-align: center; }
+    .footer-brand { justify-content: center; }
+    .footer-tagline { margin: 0 auto; }
+    .footer-socials { justify-content: center; }
+    .footer-hours li, .footer-contact li { justify-content: center; }
+    .back-to-top { bottom: 18px; right: 18px; width: 42px; height: 42px; }
+}
